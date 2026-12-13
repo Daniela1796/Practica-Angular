@@ -1,0 +1,50 @@
+<div class="card-formulario">
+  <h2 class="titulo-formulario">Formulario de participación</h2>
+
+  <form class="formulario" (ngSubmit) = "agregarJugador()">
+    <!-- Nombre -->
+    <div class="campo-grupo">
+      <label for="name" class="etiqueta">Nombre</label>
+      <input 
+        type="text" 
+        id="name" 
+        name="name"
+        [(ngModel)] = "nombre"
+        required
+        placeholder="Ej: Pedro"
+        class="entrada">
+    </div>
+
+    <!-- Apellidos -->
+    <div class="campo-grupo">
+      <label for="lastname" class="etiqueta">Apellidos</label>
+      <input 
+        type="text" 
+        id="lastname" 
+        name="lastname"
+        [(ngModel)] = "apellidos"
+        required
+        placeholder="Ej: Pérez"
+        class="entrada">
+    </div>
+
+    <!-- Número jugado -->
+    <div class="campo-grupo">
+      <label for="number" class="etiqueta">Número lotería (5 cifras)</label>
+      <input 
+        type="text" 
+        id="number" 
+        name="number"
+        maxlength="5"
+        [(ngModel)] = "numeroJugado"
+        required
+        placeholder="Ej: 04521"
+        class="entrada entrada-numero">
+    </div>
+
+    <!-- Botón Participar -->
+    <button type="submit" class="boton-participar">
+      Participar
+    </button>
+  </form>
+</div>

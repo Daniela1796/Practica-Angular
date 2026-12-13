@@ -1,0 +1,33 @@
+<p>Formulario de cualificación</p>
+<div class="form-field">
+  <form>
+    <label for="qualifications" class="form-label">Nota:</label>
+    <input
+      type="number"
+      class="form-control"
+      name="qualifications"
+      id="qualifications"
+      placeholder="0 - 5"
+      [value]="valor"
+      min="0"
+      max="5"
+      readonly
+    />
+    <button type="button" class="btn btn-info" (click)="valor = valor + 1">+</button>
+    <button type="button" class="btn btn-danger" (click)="valor = valor - 1">-</button>
+  </form>
+
+  <section>
+    <h2>Resultados:</h2>
+    <output>
+        @if(valor>= 3 && valor<=5){
+            <p>Nota aprobada</p>
+        }@else if (valor>=0 && valor<3){
+            <p> Nota reprobada</p>
+        }@else{
+            <p>Nota fuera de rango</p>
+        }
+
+    </output>
+  </section>
+</div>

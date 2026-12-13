@@ -1,0 +1,35 @@
+<!--app.html-->
+<header class="header">
+  <h1 class="h1">
+    {{ title() }}
+  </h1>
+</header>
+
+<br />
+
+<main class="panel-inferior">
+
+  <app-jugadores (enviarJugadores)="recibirJugadores($event)"></app-jugadores>
+
+  <section class="section-ganadores">
+  <button class="btn-ganadores" (click)="buscarGanadores()">Generar lista de ganadores</button>
+  <output>
+    @if (busquedaRealizada()) {
+      <ul>
+        @for (jugador of ganadores(); track $index) {
+          <li>Felicidades {{ jugador.nombreCompleto }} </li>
+        }@empty {
+          <li>No hay ganadores en esta ronda</li>
+        }
+      </ul>
+    }
+  </output>
+</section>
+
+</main>
+
+
+<app-contenedor (enviarNumero)="recibirNumeroGanador($event)"></app-contenedor>
+
+
+<router-outlet></router-outlet>

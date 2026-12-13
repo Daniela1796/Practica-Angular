@@ -1,0 +1,60 @@
+.center{
+    text-align: center;
+}
+
+@keyframes anim {
+  0%   { background-color: #dbeafe; } /* Azul cielo muy claro */
+  33%  { background-color: #93c5fd; } /* Azul pastel medio */
+  66%  { background-color: #38bdf8; } /* Cian vibrante */
+  100% { background-color: #e0f2fe; } /* Blanco azulado luminoso */
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px; /* Esta es la separación real entre balota y balota */
+  
+  animation: anim 9s infinite alternate;
+  min-height: 290px;
+  padding: 1.5rem;
+  margin: auto;
+  border-radius: 12px;
+}
+
+.button{
+    width: 40%;
+    height: auto;
+    padding: 1%;
+    margin-top: 5%;
+    color: rgb(245, 241, 18);
+    font-size: 2rem;
+    border-radius: 50px;
+    background-color: rgb(2, 2, 128);
+}
+
+.button:hover{
+  background-color: #083086;
+  transform: scale(1.02);
+}
+
+.button-participar:active {
+  transform: scale(0.98);
+}
+
+.h2{
+  background-color: rgb(2, 2, 128); 
+  color: rgba(251, 255, 29, 0.904);           
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  height: 4.5rem;
+  margin: 0; 
+  
+  font-family: Georgia, 'Times New Roman', serif; 
+  font-size: 1.8rem;
+  font-weight: bold;
+}

@@ -1,0 +1,62 @@
+.header {
+  /* Agrega márgenes alrededor para que no toque los bordes de la pantalla, igual que en el ejemplo */
+  padding: 15px 20px; 
+}
+
+.h1 {
+  background-color: rgb(2, 2, 128); 
+  color: rgba(251, 255, 29, 0.904);           
+  
+  /* Estas 3 líneas son la clave para centrar el texto vertical y horizontalmente */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  height: 4.5rem;
+  margin: 0; /* Elimina los márgenes por defecto del h1 */
+  
+  /* Ajustes de fuente para que resalte como en la imagen de referencia */
+  font-family: Georgia, 'Times New Roman', serif; 
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+
+.panel-inferior{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 3rem;
+  max-width: 72rem;
+  margin: 2rem auto;
+  padding: auto;
+  flex-wrap: wrap;
+}
+
+.section-ganadores{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.btn-ganadores{
+  width: 80%;
+    height: auto;
+    padding: 1%;
+    margin-top: 5%;
+    color: rgb(245, 241, 18);
+    font-size: 2rem;
+    border-radius: 50px;
+    background-color: rgb(2, 2, 128);
+}
+
+.btn-ganadores:hover{
+   background-color: #001d5a;
+  transform: scale(1.02);
+}
+
+.btn-ganadores:active {
+  transform: scale(0.98);
+}
+

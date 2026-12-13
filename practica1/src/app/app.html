@@ -1,0 +1,12 @@
+<header>
+  <h1>{{ title() }}</h1>
+</header>
+<app-header1></app-header1>
+<p [innerHTML]="valor"></p>
+<button (click)="saludar()">Saludar</button>
+<br>
+<input type="text" [(ngModel)]="bidireccional">
+<p>{{bidireccional}}</p>
+<br>
+<app-qualification></app-qualification>
+<router-outlet />
